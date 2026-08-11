@@ -1,0 +1,7 @@
+Requisitos Necessários para o mvp do produto:
+
+1. Sistema de cadastro dos usuários
+2. Sistema de catálago para as mais variadas peças
+3. Sistema de determinar valores totais a serem gastos
+4. Sitema de compatibilidade entre as peças no estado "montado"
+5. Sistema de capacidade de procurar peças em tempo real no mercado com as melhores promoções
