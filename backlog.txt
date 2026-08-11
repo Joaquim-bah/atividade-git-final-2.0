@@ -1,0 +1,7 @@
+Backlog:
+
+1. Criar a tabela de preços com as peças
+2. Criar uma aba aonde o computador será montado, podendo optar por ser manual ou não
+3. Criar uma aba aonde descreverá oque cada peça irá fazer
+4. Desenvolver a parte de pagamentos, e quais as formas em que o usuário poderá pagar
+5. Desenvolver a tela de teste do computador, e se estará rodando conforme os padrões do mercado
